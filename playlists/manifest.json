@@ -3,7 +3,6 @@
     "Annees_90.csv",
     "Annees_80_90.csv",
     "Annees_2000.csv",
-    "Disney.csv",
     "Rock.csv",
     "Metal.csv",
     "Pop.csv",
@@ -11,6 +10,17 @@
     "One_Hit_Wonder.csv",
     "TV_Series.csv",
     "TV_Dessins_Animes.csv",
-    "Voix_Aigues.csv"
+    "Voix_Aigues.csv",
+    "Disney.csv",
+    "Jeux_Tele.csv",
+    "Films_Cultes.csv",
+    "Jeux_Video.csv",
+    "Publicites_Cultes.csv",
+    "Karaoke_Obligatoire.csv",
+    "Dancefloor_90_2000.csv",
+    "Plaisirs_Coupables.csv",
+    "Rock_Francais.csv",
+    "Halloween.csv",
+    "Noel.csv"
   ]
 }
